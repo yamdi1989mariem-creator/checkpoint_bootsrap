@@ -1,0 +1,60 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+.text-primary {
+    color: #FEA116 !important;
+
+}
+.btn-primary {
+  background-color: #FEA116;
+}
+.hero-header {
+    background: linear-gradient(rgba(15, 23, 43, .9), rgba(15, 23, 43, .9)), url(hero-bg.jpg);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.container a{
+  font-style: italic;
+  font-family:cursive;
+  font-size: 1.3rem;
+
+}
+h1,h2,h3{
+  font-style: italic;
+  font-family: cursive;
+}
+
+.food_menu .box .imgpizza img {
+
+    max-width: 100%;
+    max-height: 145px;
+    -webkit-transition: all .2s;
+    transition: all .2s;
+}
+.food_menu .box_menu {
+  overflow: hidden;
+
+}
+.options{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.about .title .h1::after{
+  content: "";
+  display: block;
+}
+.about::before{
+  content: "";
+}
+.about , .contact{
+  margin-top: 100px;
+}
+.about .about_image img{
+  width: 100%;
+  height: 700px;
+}
